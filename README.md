@@ -151,7 +151,7 @@ pip install torch==2.9.1 torchvision -f https://mirrors.aliyun.com/pytorch-wheel
 
 # 向量处理加速（可选）
 ## 需要英伟达显卡 与 numba 一同安装自动禁用 numba
-conda install -c conda-forge cupy cuda-version=12.4
+conda install conda-forge:cupy cuda-version=12.4
 
 # 退出环境
 conda deactivate
