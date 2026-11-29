@@ -22,7 +22,7 @@ Translator Minecraft 是 [Translator Lang](https://github.com/lingxingmiao/Tools
 | 菜单 | [精致菜单](https://www.mcmod.cn/class/4053.html) | [自定义主菜单](https://www.mcmod.cn/class/1030.html) | - | - | - | - |
 | 语言文件类 | [TX Loader](https://www.mcmod.cn/class/9677.html) | [模组翻译](https://www.mcmod.cn/class/27911.html) | [GTNH Lang](https://github.com/GTNewHorizons/GTNH-Translations) | - | - | - |
 | Minecraft以外 | BepInEx插件 | [未知伤亡语言文件](https://github.com/Orsoniks/scavgame-locale) | class二进制文件 | - | - | - |
-| 数据处理 | SFT(监督微调)数据集 | DPO(直接偏好优化)数据集 | - | - | - | - |
+| 数据处理 | SFT(监督微调)数据集 | - | - | - | - | - |
 
 
 后续计划支持以下组件(可能是大饼)
@@ -53,12 +53,6 @@ Translator Minecraft 是 [Translator Lang](https://github.com/lingxingmiao/Tools
 - [Xiaomi MiMo](https://www.mcmod.cn/author/41549.html)(程序)
     - MiMo V2.5
     - MiMo V2.5 Pro
-- [Ornith](https://huggingface.co/ornith-ai)(程序)
-    - Ornith 1.0 35B
-- [Jackrong](https://huggingface.co/Jackrong)(程序)
-    - Qwopus3.6 27B Coder
-    - Qwopus3.6 27B v2
-    - Qwopus3.6 35B A3B v1
 
 ### 使用实例(请先安装下面安装)
 ```python
@@ -405,25 +399,6 @@ RMSE不代表Recall@10
 | OPQ | 67.2/57.1/48.7/42.8/41.1/42.3/47.2/49.7 / 5.8MB | 76.4/68.6/62.1/57.7/55.9/56.2/58.3/59.7 / 8.7MB | 81.1/74.9/70.0/66.6/64.9/64.8/65.7/66.7 / 11.5MB | 84.3/78.9/74.9/72.2/70.8/70.6/71.0/71.6 / 14.4MB | 88.3/84.4/81.4/79.6/78.5/78.1/78.0/78.3 / 20.0MB | 91.0/88.0/85.6/84.1/83.2/82.8/82.5/82.7 / 25.7MB | 93.6/91.6/89.8/89.0/88.5/88.2/87.9/88.0 / 37.1MB | 95.3/93.8/92.3/91.7/91.5/91.3/91.1/91.1 / 48.4MB |
 </details>
 
-### 模组装饰器
-<details>
-<summary>点击展开/收起</summary>
-    
-- `@TranslatorLib.Mods().注册分词器(语言代码string)`
-    - 输入: list[str]输入文本, 返回: list[list[str]]分词后文本
-    - 装饰示例: @TranslatorLib.Mods().注册分词器("zh_cn")
-    - 输入示例: ["我来到福建农林大学", "今天天气不错"]
-    - 返回示例: [["我", "来到", "福建", "农林", "大学"], ["今天", "天气", "不错"]]
-- `@TranslatorLib.Mods().注册量化类型(注册名称string, 标量基本位数float, 是否启用分位数裁切bool)`
-    - 输入: Quantization管理器实例, numpy.ndarray向量数组, 返回: dict向量字典
-- `@TranslatorLib.Mods().注册反量化类型(注册名称string, 标量基本位数float, 键字典list(上面返回dict的键))`
-    - 输入: Quantization管理器实例, **上面dict有的参数, 返回: numpy.ndarray向量数组
-- `@TranslatorLib.Mods().注册裁切类型(注册名称string)`
-    - 输入: Quantization管理器实例, numpy.ndarray向量数组, 返回: numpy.ndarray向量数组
-- `@TranslatorLib.Mods().注册索引类型(名称string, 数据源string", 支持增量bool, 包装型bool):`
-    - 输入: Index管理器实例, numpy.ndarray向量数组, Index索引实例, 返回: Index索引实例, bool是否要训练索引
-</details>
-
 ## 更新日志
 版本控制：我看着差不多了就发，看起来没什么问题并且版本大于Bata.2我就有概率会发一个正式版，正式版前一个Bata版本一般会有大量BUG修复。
 <details>
@@ -436,6 +411,12 @@ RMSE不代表Recall@10
 
 ### Release.1.6 Bata.5
 - IPVS: 搜索爱笔思画中的图像
+
+### Release.1.7 Bata.1
+- IPVS
+    - 添加 .hsj(画世界) 格式解析
+    - 修复 转换图像过多导致内存核爆导致的死机的问题
+    - 删除 张量链分解调用
     
 </details>
 </details>
@@ -1113,6 +1094,7 @@ AI给我加了一堆BUG所以不发布
 #### 软件更新日志
 - 添加 MaxToken退回逻辑![](https://img.shields.io/badge/状态-等待中-blue)
 - 添加 跳过已经被翻译到目标语言的过滤器![](https://img.shields.io/badge/状态-等待中-blue)
+- 添加 等待翻译请求槽位自旋超时![](https://img.shields.io/badge/状态-等待中-blue)
 - 添加 API接口
     - 添加 Open~~Close~~AI Chat Completions 端点(仅纯文本翻译)![](https://img.shields.io/badge/状态-等待中-blue)
 - 修改 模组包含输出语言语言文件时不再跳过![](https://img.shields.io/badge/状态-等待中-blue)
