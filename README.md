@@ -1094,7 +1094,6 @@ AI给我加了一堆BUG所以不发布
 #### 软件更新日志
 - 添加 MaxToken退回逻辑
 - 添加 跳过已经被翻译到目标语言的过滤器
-- 添加 等待翻译请求槽位自旋超时![](https://img.shields.io/badge/状态-进行中-brightgreen)
 - 添加 模组多语言文件识别输入![](https://img.shields.io/badge/状态-进行中-brightgreen)
 - 添加 RAG检索重排模型使用
 - 添加 API接口
