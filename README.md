@@ -1095,16 +1095,17 @@ AI给我加了一堆BUG所以不发布
 - 添加 MaxToken退回逻辑![](https://img.shields.io/badge/状态-进行中-brightgreen)
 - 添加 跳过已经被翻译到目标语言的过滤器
 - 添加 等待翻译请求槽位自旋超时![](https://img.shields.io/badge/状态-进行中-brightgreen)
-- 添加 模组多语言文件识别输入![](https://img.shields.io/badge/状态-等待中-blue)
-- 添加 RAG检索重排模型使用![](https://img.shields.io/badge/状态-等待中-blue)
+- 添加 模组多语言文件识别输入![](https://img.shields.io/badge/状态-进行中-brightgreen)
+- 添加 RAG检索重排模型使用![](https://img.shields.io/badge/状态-进行中-brightgreen)
 - 添加 API接口
     - 添加 Open~~Close~~AI Chat Completions 端点(仅纯文本翻译)![](https://img.shields.io/badge/状态-等待中-blue)
-- 修改 模组包含输出语言语言文件时不再跳过![](https://img.shields.io/badge/状态-等待中-blue)
+- 修改 模组包含输出语言语言文件时不再跳过![](https://img.shields.io/badge/状态-进行中-brightgreen)
 - 修复 GGML量化无法量化传统以外的类型![](https://img.shields.io/badge/状态-等待中-blue)
 - 修复 非lang文件夹下的语言文件也会被翻译导致游戏无法启动
 - 修复 26.x版本使用VaultPatcher1.5.4游戏报错的问题
 - 修复 即使一个索引数量都没有也会处理向量和索引的问题
 - 修复 连接会话溢出导致槽位越来越少导致翻译速度下降导致用户弘文
+- 修复 重排模型关闭会话不小心写成关闭嵌入模型会话的问题
    
 ### 其他正在进行时
 - 滚木
