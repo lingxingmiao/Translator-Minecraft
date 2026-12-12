@@ -1100,6 +1100,8 @@ AI给我加了一堆BUG所以不发布
 - 添加 模组多语言文件识别输入
 - 添加 RAG检索重排模型使用
 - 添加 日志按天归档![](https://img.shields.io/badge/状态-进行中-brightgreen)
+- 添加 RAG结果到上下文的上文![](https://img.shields.io/badge/状态-进行中-brightgreen)
+- 添加 分批翻译于分配检索![](https://img.shields.io/badge/状态-进行中-brightgreen)
 - 添加 API接口
     - 添加 Open~~Close~~AI Chat Completions 端点(仅纯文本翻译)![](https://img.shields.io/badge/状态-等待中-blue)
 - 修改 模组包含输出语言语言文件时不再跳过
