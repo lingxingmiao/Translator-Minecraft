@@ -1100,10 +1100,9 @@ AI给我加了一堆BUG所以不发布
 - 添加 模组多语言文件识别输入
 - 添加 RAG检索重排模型使用
 - 添加 日志按天归档![](https://img.shields.io/badge/状态-进行中-brightgreen)
-- 添加 RAG结果到上下文的上文![](https://img.shields.io/badge/状态-进行中-brightgreen)
+- 添加 RAG内容添加到上下文而不是标签
 - 添加 分批翻译于分配检索![](https://img.shields.io/badge/状态-进行中-brightgreen)
-- 添加 API接口
-    - 添加 Open~~Close~~AI Chat Completions 端点(仅纯文本翻译)![](https://img.shields.io/badge/状态-等待中-blue)
+- 优化 BM25检索效率
 - 修改 模组包含输出语言语言文件时不再跳过
 - 修复 GGML量化无法量化传统以外的类型![](https://img.shields.io/badge/状态-等待中-blue)
 - 修复 非lang文件夹下的语言文件也会被翻译导致游戏无法启动
@@ -1114,6 +1113,7 @@ AI给我加了一堆BUG所以不发布
 - 修复 批量翻译退回单条翻译RAG质量意外下降的问题
 - 修复 模组文件写入全局共用一把锁的问题
 - 修复 使用BM25模式还是会因为LANG索引生成向量
+- 删除 标签式上下文于RAG内容
    
 ### 其他正在进行时
 - 滚木
