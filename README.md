@@ -1107,7 +1107,7 @@ AI给我加了一堆BUG所以不发布
 - 添加 分批翻译于分配检索![](https://img.shields.io/badge/状态-进行中-brightgreen)
 - 添加 API请求OpenAI端点
     - (v1)/chat/completions 反攻击端点,固定返回"https://openai.com/"字符串
-    - (v1)/v1/models 返回配置模型
+    - (v1)/models 返回配置模型
 - 优化 BM25检索效率
 - 修改 模组包含输出语言语言文件时不再跳过
 - 修复 GGML量化无法量化传统以外的类型![](https://img.shields.io/badge/状态-等待中-blue)
