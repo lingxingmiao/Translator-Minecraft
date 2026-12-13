@@ -1102,7 +1102,7 @@ AI给我加了一堆BUG所以不发布
 - 添加 跳过已经被翻译到目标语言的过滤器
 - 添加 模组多语言文件识别输入
 - 添加 RAG检索重排模型使用
-- 添加 日志按天归档![](https://img.shields.io/badge/状态-进行中-brightgreen)
+- 添加 日志按天归档
 - 添加 RAG内容添加到上下文而不是标签
 - 添加 分批翻译于分配检索![](https://img.shields.io/badge/状态-进行中-brightgreen)
 - 优化 BM25检索效率
