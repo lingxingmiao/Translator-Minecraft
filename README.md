@@ -50,9 +50,12 @@ Translator Minecraft 是 [Translator Lang](https://github.com/lingxingmiao/Tools
     - Qwen3.6 Max
     - Qwen3.7 Plus
     - Qwen3.7 Max
+    - Qwen4 35B A3B
 - [Xiaomi MiMo](https://www.mcmod.cn/author/41549.html)(程序)
     - MiMo V2.5
     - MiMo V2.5 Pro
+- Hunyuan
+    - Hy4 Flash
 
 ### 使用实例(请先安装下面安装)
 ```python
