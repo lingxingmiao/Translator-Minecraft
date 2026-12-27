@@ -41,7 +41,7 @@ Translator Minecraft 是 [Translator Lang](https://github.com/lingxingmiao/Tools
     - DeepSeek V4 Flash Preview
     - DeepSeek V4 Flash 0731
     - DeepSeek V4.1 Flash 0910
-    - DeepSeek V4.1 Flash 1017
+    - DeepSeek V4.1 Flash 1017（1214幻觉率比1017还高）
     - DeepSeek V4 Pro Preview
 - [Qwen](https://www.mcmod.cn/author/38153.html)(程序)
     - Qwen2.5 Max([Translator Lang](https://github.com/lingxingmiao/Tools/tree/main/Minecraft%20AI%E7%BF%BB%E8%AF%91%E5%B7%A5%E5%85%B7/ver1.0))
@@ -50,12 +50,14 @@ Translator Minecraft 是 [Translator Lang](https://github.com/lingxingmiao/Tools
     - Qwen3.6 Max
     - Qwen3.7 Plus
     - Qwen3.7 Max
-    - Qwen4 35B A3B
 - [Xiaomi MiMo](https://www.mcmod.cn/author/41549.html)(程序)
     - MiMo V2.5
     - MiMo V2.5 Pro
-- Hunyuan
+- [Kimi](https://www.mcmod.cn/author/36410.html)(程序)
+    - Kimi K3.2 Flash
+- [Hunyuan](https://www.mcmod.cn/author/44333.html)(程序)
     - Hy4 Flash
+    - Hy4.1 Flash
 
 ### 使用实例(请先安装下面安装)
 ```python
@@ -1105,6 +1107,7 @@ AI给我加了一堆BUG所以不发布
 - 添加 日志按天归档
 - 添加 RAG内容添加到上下文而不是标签
 - 添加 分批翻译于分配检索![](https://img.shields.io/badge/状态-进行中-brightgreen)
+- 添加 实时添加翻译缓存![](https://img.shields.io/badge/状态-进行中-brightgreen)
 - 添加 API请求OpenAI端点
     - (v1)/chat/completions 反攻击端点,固定返回"https://openai.com/"字符串
     - (v1)/models 返回配置模型
