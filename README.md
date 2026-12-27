@@ -58,6 +58,8 @@ Translator Minecraft 是 [Translator Lang](https://github.com/lingxingmiao/Tools
 - [Hunyuan](https://www.mcmod.cn/author/44333.html)(程序)
     - Hy4 Flash
     - Hy4.1 Flash
+- [ChatGPT](https://www.mcmod.cn/author/29553.html)(程序)
+    - GPT 6.3 Astra
 
 ### 使用实例(请先安装下面安装)
 ```python
