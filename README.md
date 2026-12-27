@@ -1106,7 +1106,7 @@ AI给我加了一堆BUG所以不发布
 - 添加 RAG检索重排模型使用
 - 添加 日志按天归档
 - 添加 RAG内容添加到上下文而不是标签
-- 添加 分批翻译于分配检索![](https://img.shields.io/badge/状态-进行中-brightgreen)
+- 添加 分批翻译于分配检索
 - 添加 实时添加翻译缓存
 - 添加 API请求OpenAI端点
     - (v1)/chat/completions 反攻击端点,固定返回 "https://huggingface.co/collections/tencent/hy-mt3" 字符串
